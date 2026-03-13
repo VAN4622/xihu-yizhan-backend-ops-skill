@@ -1,0 +1,4 @@
+interface:
+  display_name: "溪湖驿站后台运营能力"
+  short_description: "查看看板、工会审核、发布公告，使用 Agent Client 换 token 调后台"
+  default_prompt: "Use $xihu-yizhan-backend-ops to operate the remote 溪湖驿站 backend with AGENT_CLIENT_ID and AGENT_CLIENT_SECRET."
